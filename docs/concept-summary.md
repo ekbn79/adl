@@ -17,6 +17,13 @@ and tie the biometric and access-control spend to approval of a security charge.
 | Mzuzu | 2 | 2 | 100 | 0 | 12 | 1 |
 | Karonga, Likoma | 2 | 0 | 0 | 0 | 18 | 2 |
 
+## Option: Mobipeya mobile scan-to-pay
+Drivers scan a QR code (static on bay signs, kiosks and forecourt; dynamic on each pay-at-exit screen) with the Mobipeya app,
+confirm plate and fee with their PIN, and the signed confirmation marks the session paid so the barrier lifts on the plate read
+within a 15-minute grace period. Also usable for stay extensions, pre-bookings, permits and ID card fees.
+Cost about USD 39,000 loaded (integration USD 25,000, QR signage USD 6,000); off in the base case, switch on the Inputs sheet.
+Mobipeya's API, merchant fees and Reserve Bank of Malawi authorisation must be confirmed with the provider (risk R19).
+
 ## Architecture
 Channels (web/app, USSD, airlines, payment rails) -> **ADL-built platform** (APIs and events, pricing and payments hub,
 identity and permits, ops console and BI) -> bought engines (PARCS/ANPR, PACS, e-gate biometrics, VMS) -> field devices

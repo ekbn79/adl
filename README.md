@@ -9,8 +9,10 @@ for Airports Developments Limited (ADL) airports: Kamuzu International (Lilongwe
 | Path | What it is |
 | --- | --- |
 | `docs/concept-summary.md` | Concept summary: scope, architecture, costs, returns, risks, roadmap |
+| `docs/ADL_Landside_Access_Concept.docx` | Full concept document in Word (diagrams, charts, tables) |
+| `docs/ADL_Landside_Access_Risk_Register.docx` | Detailed risk register in Word (19 risks, causes, effects, owners, residual scores) |
 | `model/ADL_Landside_Access_Financial_Model.xlsx` | Financial model: inputs, bill of quantities, operations, cash flow, risk register (all formulas, editable inputs) |
-| `model/build_model.py`, `model/risks.json` | Script that regenerates the workbook (`python3 build_model.py out.xlsx risks.json`) |
+| `model/build_model.py`, `model/risks.json`, `model/risk_docx.py` | Scripts that regenerates the workbook (`python3 build_model.py out.xlsx risks.json`) |
 
 The full concept document (with diagrams and charts) is kept as a Claude Doc and linked from the project thread.
 

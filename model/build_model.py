@@ -40,6 +40,7 @@ def sec(t):
 sec("Scenario")
 inp("scen", "Active scenario (1 = Conservative, 2 = Base, 3 = Upside)", 2, "index", "Drives the scenario table below")
 inp("fee_on", "Include passenger security facilitation charge? (1 = yes, 0 = no)", 0, "switch", "Needs Government / DCA approval; off in base")
+inp("mobipeya_on", "Include Mobipeya scan-to-pay option? (1 = yes, 0 = no)", 0, "switch", "QR scan-to-pay via Mobipeya app; confirm API, fees and licensing with Mobipeya")
 inp("precinct_on", "Include precinct (forecourt) ANPR access charge? (1 = yes, 0 = no)", 0, "switch", "Needs board and stakeholder approval; off in base")
 sec("General")
 inp("disc", "Discount rate (USD, nominal)", 0.12, "%", "Planning rate; align with ADL / Treasury hurdle rate", PCT)
@@ -143,12 +144,15 @@ boq = [
  ("V01","P","Services","Payment gateway and mobile money integration and certification","lot",60000,1,0),
  ("V02","S","Services","Training and change management","lot",60000,1,0),
  ("V03","S","Services","Training, phase 2","lot",15000,0,1),
+ ("V05","P","Services","Option: Mobipeya scan-to-pay integration and certification (qty follows Inputs switch)","lot",25000,"MOBI",0),
+ ("H23","P","Hardware","Option: Mobipeya QR signage on bays, kiosks and forecourt (qty follows Inputs switch)","lot",6000,"MOBI",0),
  ("V04","S","Services","Data protection impact assessment, security accreditation, penetration test","lot",45000,1,0),
 ]
 r0 = 5
 for i, row in enumerate(boq):
     rr = r0 + i
     for j, v in enumerate(row):
+        if v == "MOBI": v = f"={N['mobipeya_on']}"
         c = wc.cell(row=rr, column=1+j, value=v)
         if j >= 5: c.font = BLUE; c.fill = INFILL
     wc.cell(row=rr, column=6).number_format = USD
