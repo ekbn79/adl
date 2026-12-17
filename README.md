@@ -1,0 +1,23 @@
+# ADL Landside & Access Platform (LAP)
+
+Concept for an integrated smart parking (ANPR) and perimeter / terminal access-control system
+for Airports Developments Limited (ADL) airports: Kamuzu International (Lilongwe), Chileka
+(Blantyre), then Mzuzu, Karonga and Likoma.
+
+## Contents
+
+| Path | What it is |
+| --- | --- |
+| `docs/concept-summary.md` | Concept summary: scope, architecture, costs, returns, risks, roadmap |
+| `model/ADL_Landside_Access_Financial_Model.xlsx` | Financial model: inputs, bill of quantities, operations, cash flow, risk register (all formulas, editable inputs) |
+| `model/build_model.py`, `model/risks.json` | Script that regenerates the workbook (`python3 build_model.py out.xlsx risks.json`) |
+
+The full concept document (with diagrams and charts) is kept as a Claude Doc and linked from the project thread.
+
+## Headline numbers (base case, USD)
+
+- Capex: about 4.6 million loaded (phase 1: 3.9 million in 2027; phase 2: 0.7 million in 2028), plus a 0.9 million hardware refresh in year 7.
+- Parking pays for itself; access control (e-gates, doors, vehicle gates) is a security cost.
+- The programme pays back in 2035 (IRR 10.2%) only with a USD 1 security facilitation charge per departing passenger and a USD 0.50 ANPR precinct charge per vehicle. Without new charges it does not pay back within 10 years.
+
+All revenue baselines, passenger and vehicle counts are planning assumptions to be replaced with ADL actuals on the `Inputs` sheet.
