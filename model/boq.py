@@ -104,6 +104,7 @@ def widths(t,w):
     for row in t.rows:
         for i,x in enumerate(w): row.cells[i].width=Cm(x)
 d.add_heading("ADL Landside & Access Platform: Bill of Quantities",0)
+d.add_paragraph("By Emmanuel Ndilowe KB, Dividend Group, Lilongwe").runs[0].bold=True
 d.add_paragraph("Airports Developments Limited · Smart parking (ANPR) and perimeter / terminal access control · Concept-stage estimate · December 2026")
 d.add_heading("1. Basis of the bill",1)
 for s in [
@@ -155,6 +156,7 @@ d.save(sys.argv[1])
 wb=Workbook(); ws=wb.active; ws.title="BoQ"
 HF=PatternFill("solid",fgColor="1F3864"); SF=PatternFill("solid",fgColor="D9E1F2"); IF=PatternFill("solid",fgColor="FFF2CC")
 ws["A1"]="ADL Landside & Access Platform: Bill of Quantities (USD, excl. VAT and duty)"; ws["A1"].font=Font(bold=True,size=14)
+ws["A3"]="By Emmanuel Ndilowe KB, Dividend Group, Lilongwe"
 ws["A2"]="Blue cells are quantities and estimated rates; bidders overwrite the Rate column. Amount = total quantity x rate."
 hd=["Item","Description","Specification","Unit"]+SITES+["Total qty","Rate (USD)","Amount (USD)","Type"]
 r=4

@@ -15,6 +15,7 @@ sec.page_width, sec.page_height = Cm(29.7), Cm(21.0)
 for m in ("left_margin","right_margin","top_margin","bottom_margin"): setattr(sec,m,Cm(1.5))
 st=d.styles['Normal']; st.font.name='Calibri'; st.font.size=Pt(9.5)
 d.add_heading('ADL Landside & Access Platform: Risk Management Register',0)
+d.add_paragraph('By Emmanuel Ndilowe KB, Dividend Group, Lilongwe').runs[0].bold=True
 d.add_paragraph('Airports Developments Limited · Concept stage · December 2026')
 d.add_heading('Method',1)
 d.add_paragraph('Likelihood (L) and impact (I) are scored 1 to 5; score = L × I. High is 15 or more, medium 8 to 14, low under 8. '
