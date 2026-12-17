@@ -101,6 +101,9 @@ for code,name,when,gate,acts,dels,days in PH:
     for a in acts: d.add_paragraph(a,style="List Bullet")
     d.add_paragraph("Deliverables").runs[0].bold=True
     for a in dels: d.add_paragraph(a,style="List Number")
+d.add_heading("Our partner: Nyezitech Solutions",2)
+d.add_paragraph("Nyezitech Solutions is Dividend Group's local partner for parking management systems. It designs, installs and maintains parking and vehicle access systems: ticket dispensers and pay stations, boom barriers and automatic gates, ANPR, cashless payment including mobile money and QR scan-to-pay, tariff, season pass and validation management, RFID vehicle access control, live monitoring, and local installation, maintenance and support.")
+d.add_paragraph("Within this engagement Nyezitech supports Dividend Group with site surveys, local technical knowledge and practical input on maintainability, within the fees below. The conflict-of-interest arrangements in section 7 apply.")
 d.add_heading("5. Team",1)
 table(["Role","Responsibility","Day rate (USD)"],[
  (n,{"ED":"Overall accountability, Board and stakeholder engagement","PM":"PMO, plans, reporting, vendor coordination","CF":"Business case, funding, charges, revenue assurance",
@@ -126,7 +129,7 @@ d.add_heading("7. Commercial terms",1)
 for x in ["10% of each phase fee is held back and paid only when the phase's gate is passed (Gate 1, contract award, Gate 2 and go-live, Gate 3 and handover).",
           "Phase A can be bought on its own; ADL decides on phases B to D after Gate 1.",
           "Optional after handover: a revenue assurance retainer of 4 days a month (about USD 2,000 a month) to review exceptions, pricing and SLA performance.",
-          "Dividend Group is independent of all bidders and will declare any conflict of interest; we will not bid for supply contracts in this programme.",
+          "Dividend Group works in partnership with Nyezitech Solutions and declares this to ADL. If Nyezitech takes part in any bid, Dividend Group will not write the evaluation criteria for that lot, evaluate those bids or sign their acceptance tests; ADL appoints an independent evaluator for that work, and Dividend Group's fee falls by the days it does not deliver.",
           "All data, models and documents produced belong to ADL."]:
     d.add_paragraph(x,style="List Bullet")
 d.add_heading("8. How we will measure success",1)
