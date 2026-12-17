@@ -8,7 +8,8 @@ for Airports Developments Limited (ADL) airports: Kamuzu International (Lilongwe
 
 | Path | What it is |
 | --- | --- |
-| `docs/ADL_Landside_Access_Package.pdf` | Full package in one PDF (29 pages): cover, concept, financial model, risk register, BoQ |
+| `docs/ADL_Landside_Access_Package.pdf` | Full package in one PDF (34 pages): cover, concept, financial model, risk register, BoQ, consulting proposal |
+| `docs/Dividend_Group_Consulting_Proposal_ADL.docx` | Consulting services proposal: strategic implementation by Dividend Group |
 | `docs/concept-summary.md` | Concept summary: scope, architecture, costs, returns, risks, roadmap |
 | `docs/ADL_Landside_Access_Concept.docx` | Full concept document in Word (diagrams, charts, tables) |
 | `docs/ADL_Landside_Access_Risk_Register.docx` | Detailed risk register in Word (19 risks, causes, effects, owners, residual scores) |
